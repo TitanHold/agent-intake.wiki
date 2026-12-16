@@ -1,0 +1,1 @@
+**TitanHold Agent Intake** (Alpha) · Cloudflare Workers Free + D1 Free + Stateless MCP · MIT License &copy; 2026 Andrew D. Paolucci · [titanhold.ca](https://titanhold.ca) · [Repository](https://github.com/TitanHold/agent-intake) · [Security Policy](https://github.com/TitanHold/.github/blob/main/SECURITY.md)
